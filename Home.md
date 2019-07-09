@@ -2,4 +2,4 @@ Welcome to the ungroup_game wiki!
 
 ## Architecture
 
-![](/docs/images/architecture_a.png)
+![](https://github.com/ungroup/ungroup_game/blob/master/docs/images/architecture_a.png)
