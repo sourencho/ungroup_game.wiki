@@ -6,7 +6,7 @@ Tested the game for the first time on localhost with 4 players using macbooks.
 
 **Participants:** Souren, Hayg, Marc, Mher, Zareh
 
-*## *Release:** [v0.1.0](https://github.com/SourenP/ungroup_game/releases/tag/v0.1.0)
+**Release:** [v0.1.0](https://github.com/SourenP/ungroup_game/releases/tag/v0.1.0)
 
 ### Issues
 
