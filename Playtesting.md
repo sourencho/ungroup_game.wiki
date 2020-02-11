@@ -1,4 +1,4 @@
-## Playtest 001
+## Playtest 01
 
 Tested the game for the first time on localhost with 4 players using macbooks.
 
