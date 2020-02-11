@@ -8,6 +8,11 @@ Tested the game for the first time on localhost with 4 players using macbooks.
 
 **Release:** [v0.1.0](https://github.com/SourenP/ungroup_game/releases/tag/v0.1.0)
 
+### Crashes
+
+- A client running the game on an older macbook crashed twice due to graphics related issues
+([traceback](https://gist.github.com/SourenP/7b6ea093f56d311afbde6e09a573c056)).
+
 ### Issues
 
 - Some players didn't realize that the letters on the edge of the screen indicate the locations of the mines 
