@@ -16,7 +16,7 @@ Tested the game for the first time on localhost with 4 players using macbooks.
 ### Issues
 
 - Some players didn't realize that the letters on the edge of the screen indicate the locations of the mines 
-- When in a group it's not clear which direction you're pointing
+- When in a group it's not clear which direction you're pointing ([#208](https://github.com/SourenP/ungroup_game/issues/208))
 - When in a group it's not clear which direction other players want to go
 - Even on the local network the game was very choppy and laggy 
 - Background and group jiggle at this resolution 
